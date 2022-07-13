@@ -1,2 +1,3 @@
 - mct is removed as a global variable; you have to use `get_mct()` or `core:get_static_object("mod_configuration_tool")`
 - the mct_section default sort order is set to "index" instead of "key" now. You can still sort by key by using mct_mod:set_section_sort_function("key")
+- option default sort order is set to the saqme as above, and can be changed with mct_section:set_option_sort_function("key")
