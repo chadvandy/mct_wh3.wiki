@@ -26,5 +26,7 @@
 - Reinstated: `mct_mod:get_settings()`.
 - New method: `mct_mod:get_settings_by_section(section_key)`. Same as above, but for only a specified section.
 - `mct_option:get_default_value(only_set)` - get the default setting for this option. If `true` is passed, it will only return a value if one was set using `mct_option:set_default_value(val)` - this is for the new "Revert to Defaults" buttons.
+- `mct_section:set_is_collapsible(true|false)` - collapsible sections have a header that can be pressed to show/hide the contents of that section. Non-collapsible sections will always be fully opened and their header is normal text.
+- `mct_section:set_description(text)` - assign text that will show up directly under the section header.
 
 - I am starting to remove the "is_localised" boolean from almost all text functions in the game, and will instead just handle those automatically by testing if text is localised or not on the fly.
