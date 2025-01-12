@@ -26,11 +26,11 @@ end
 ## mct:register_mod(name)
 
 | Parameter | Type | Description |
-|-|-|-|
+|---------- |------|-------------|
 | name | string | The "key" for the newly created MCT.Mod. Should be globally unique. |
 
-| Return | Type | Description |
-|-|-|-|
+| Return    | Type | Description |
+|---------- |------|-------------|
 | 1 | MCT.Mod | The newly created MCT.Mod object. |
 
 Primary way of creating a new MCT.Mod object. Should be used in a `.pack/script/mct/settings/?.lua` file.
