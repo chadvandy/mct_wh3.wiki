@@ -17,6 +17,10 @@ end
 ```
 
 # Methods
+| Method           | Description                      |
+| ------------     | ---------------------------      |
+| [https://github.com/chadvandy/mct_wh3/wiki/API-%E2%80%90-MCT#mctregister_modname](`register_mod`)   | Create a new MCT.Mod object. |
+
 
 ## mct:register_mod(name)
 
